@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exemplo UC2 – Senac SC (Site Simples)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Exemplo de site educacional estilo Senac SC para atividades UC2: HTML semântico, CSS, responsividade e acessibilidade." />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo" role="banner">
+    <div class="container topo__wrap">
+      <div class="logo" aria-label="Logo do site">
+        <span class="logo__marca">Senac<span>SC</span></span>
+      </div>
+      <nav class="menu" aria-label="Menu principal">
+        <button class="menu__toggle" aria-expanded="false" aria-controls="nav-lista">Menu</button>
+        <ul id="nav-lista" class="menu__lista">
+          <li><a href="#home" class="ativo">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HOME / HERO -->
+    <section id="home" class="hero" aria-label="Destaque inicial">
+      <div class="container hero__wrap">
+        <div class="hero__texto">
+          <h1>Formação que transforma o seu futuro</h1>
+          <p>Exemplo de página educacional inspirada nas cores e estilo do portal do Senac SC. Estrutura pronta para UC2: HTML semântico, CSS, responsividade e boas práticas de acessibilidade.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--primario" href="#cursos">Ver Cursos</a>
+            <a class="btn btn--secundario" href="#contato">Fale Conosco</a>
+          </div>
+        </div>
+        <div class="hero__figura" aria-hidden="true">
+          <div class="ilustra"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao" aria-labelledby="tit-sobre">
+      <div class="container">
+        <h2 id="tit-sobre">Sobre</h2>
+        <div class="grid-2">
+          <div>
+            <p>
+              Este é um projeto exemplo para a Unidade Curricular 2 – Estruturar Aplicações Front-End para Web.
+              Aqui trabalhamos <strong>HTML semântico</strong>, <strong>CSS</strong>, <strong>responsividade</strong>,
+              acessibilidade e organização de conteúdos.
+            </p>
+            <ul class="lista-marcadores">
+              <li>HTML: <code>&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;footer&gt;</code></li>
+              <li>CSS: variáveis, grid, flex, tipografia e cores</li>
+              <li>Responsivo: <code>@media</code> queries para mobile e desktop</li>
+              <li>Acessibilidade: textos alternativos, contraste, navegação por teclado</li>
+            </ul>
+          </div>
+          <div class="cartao destaque">
+            <h3>Missão</h3>
+            <p>Demonstrar uma base sólida para iniciar projetos web reais com foco em qualidade visual e técnica.</p>
+            <h3>Valores</h3>
+            <p>Colaboração, responsabilidade, respeito à propriedade intelectual e compromisso com usabilidade e acessibilidade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao bg-claro" aria-labelledby="tit-servicos">
+      <div class="container">
+        <h2 id="tit-servicos">Serviços</h2>
+        <div class="grid-3 cards">
+          <article class="card">
+            <h3>Web Design</h3>
+            <p>Criação de interfaces responsivas focadas em experiência do usuário (UX) e acessibilidade.</p>
+          </article>
+          <article class="card">
+            <h3>Desenvolvimento</h3>
+            <p>Estruturação HTML/CSS com boas práticas e performance para múltiplos dispositivos.</p>
+          </article>
+          <article class="card">
+            <h3>Suporte</h3>
+            <p>Manutenção, otimizações, SEO básico e integração com redes sociais e ferramentas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS (6 FOTOS) -->
+    <section id="cursos" class="secao" aria-labelledby="tit-cursos">
+      <div class="container">
+        <h2 id="tit-cursos">Cursos (Exemplos)</h2>
+        <p class="sub">Seis cards com imagem ilustrativa (placeholders), título e CTA.</p>
+
+        <div class="grid-3 cards cursos">
+          <!-- Use imagens reais depois; aqui são placeholders acessíveis -->
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Programação Web"></figure>
+            <h3>Programação Web</h3>
+            <p>HTML, CSS e fundamentos de front-end.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Design UX/UI"></figure>
+            <h3>Design UX/UI</h3>
+            <p>Layouts, protótipos e experiência do usuário.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Dados e SQL"></figure>
+            <h3>Dados e SQL</h3>
+            <p>Modelagem, consultas e integração com sistemas.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Marketing Digital"></figure>
+            <h3>Marketing Digital</h3>
+            <p>Presença online, redes sociais e conteúdo.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Segurança da Informação"></figure>
+            <h3>Segurança da Informação</h3>
+            <p>Boas práticas, políticas e ferramentas.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+
+          <article class="card curso">
+            <figure class="thumb" aria-label="Imagem ilustrativa do curso de Empreendedorismo"></figure>
+            <h3>Empreendedorismo</h3>
+            <p>Planejamento, inovação e gestão de projetos.</p>
+            <a class="btn btn--link" href="#">Saiba mais</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="secao bg-claro" aria-labelledby="tit-faq">
+      <div class="container">
+        <h2 id="tit-faq">FAQ</h2>
+        <div class="faq">
+          <details>
+            <summary>Como funciona a inscrição?</summary>
+            <p>Você pode realizar a inscrição online e enviar documentos digitalmente. Em seguida, um orientador entrará em contato.</p>
+          </details>
+          <details>
+            <summary>Quais são os pré-requisitos?</summary>
+            <p>Para cursos técnicos, normalmente exige-se ensino médio em andamento ou completo. Consulte o edital do curso específico.</p>
+          </details>
+          <details>
+            <summary>Há suporte após o término do curso?</summary>
+            <p>Sim, oferecemos suporte de carreira, indicações e materiais complementares para os concluintes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao" aria-labelledby="tit-contato">
+      <div class="container">
+        <h2 id="tit-contato">Contato</h2>
+        <form class="form" aria-label="Formulário de contato">
+          <div class="grid-2">
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+            </div>
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea>
+          </div>
+          <button class="btn btn--primario" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" role="contentinfo">
+    <div class="container rodape__wrap">
+      <p>&copy; <span id="ano"></span> Exemplo UC2 – Senac SC. Todos os direitos reservados.</p>
+      <nav aria-label="Links de rodapé">
+        <ul class="rodape__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Ano automático no rodapé
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Toggle de menu mobile
+    const btn = document.querySelector('.menu__toggle');
+    const lista = document.getElementById('nav-lista');
+    btn.addEventListener('click', () => {
+      const aberto = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!aberto));
+      lista.classList.toggle('aberto');
+    });
+  </script>
+</body>
+</html>
